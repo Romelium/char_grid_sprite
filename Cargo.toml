@@ -1,0 +1,19 @@
+[package]
+name = "char_grid_sprite"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.78"
+description = "Fast, zero-dependency parser for plaintext character-grid sprite sheets"
+license = "MIT"
+repository = "https://github.com/Romelium/char_grid_sprite"
+documentation = "https://docs.rs/char_grid_sprite"
+readme = "README.md"
+keywords = ["sprite", "pixel-art", "parser", "gamedev", "no-std"]
+categories = ["parsing", "graphics", "no-std"]
+
+[features]
+default = ["std"]
+std = []
+
+[package.metadata.docs.rs]
+all-features = true
